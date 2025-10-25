@@ -1,0 +1,182 @@
+
+body{
+background-image: url("https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdjEwMTYtYy0wOF8xLWtzaDZtemEzLmpwZw.jpg");
+background-repeat: no-repeat;
+background-size: cover;
+}
+nav{
+    background-color: lightblue;
+    border-radius: 10px;
+    padding:5px;
+}
+.nb{
+    color:black;
+    padding-left:20px;
+    padding-right:35%;
+    font-size:xx-large;
+}
+
+.A{
+    color: black;
+    padding:10px;
+    font-size: x-large;
+}
+ nav a:hover{
+    color:darkcyan;
+}
+.home{
+    color:lightblue;
+}
+img{
+    border-radius: 10px;
+}
+.P{
+    padding-top:30px;
+    padding-left:20%;
+    padding-right:20%;
+    font-size:x-large
+}
+.H{
+    padding-top:40px;
+}
+.ab{
+    color:white;
+}
+.Q{
+    font-size:xx-large;
+    color:darkcyan; 
+}
+.C{
+    color:lightblue;
+    font-size:x-large;
+     padding-left:10%;
+    padding-right:10%;
+}
+.E{
+    color:lightblue;
+    font-size:x-large;
+    padding-top:30px;
+    padding-bottom:30px;
+    padding-left:15%;
+    padding-right:15%;
+}
+.W{
+    color:lightblue;
+    font-size:x-large;
+    padding-top:30px;
+    padding-bottom:50px;
+    padding-left:10%;
+    padding-right:10%;
+}
+.R{
+    color:lightblue;
+}
+.T{
+    font-size: x-large;
+}
+.Y{
+    color:darkcyan;
+     padding-top:50px;
+    padding-bottom:50px;
+}
+.U{
+    padding-top:30px;
+    font-size: xx-large;
+     padding-bottom:20px;
+}
+.U a:hover{
+    color:lightblue
+}
+.I{
+    color: darkcyan;
+    padding:20px;
+   
+}
+button {
+    background-color:lightblue;
+    border-radius: 5px;
+    padding:10px;
+}
+.O{
+    color:darkcyan;
+    padding-top:50px;
+    padding-bottom: 30px;;
+
+}
+.S{
+    color: darkcyan;
+    padding-bottom: 20px;
+    padding-top:30px;
+}
+.D{
+    color:lightblue;
+}
+.G{
+    border-style: ridge;
+    border-radius: 10px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin-left:35%;
+    margin-right:35%;
+}
+.F{
+    padding:10px;
+    border-radius: 10px;
+    background-color: lightblue;
+    
+}
+.H{
+
+    padding-left:15%;
+    padding-right:15%;
+    padding-bottom:30px;
+}
+
+.J{
+    color:darkcyan;
+    padding-right:13%;
+}
+.K{
+    border-radius: 10px;
+}
+.L{
+    padding:10%;
+}
+.Z{
+    color: lightblue;
+    padding-left:30px;
+    padding-right:30px;
+}
+.X{
+    color:darkcyan;
+    font-size: xx-large;
+    
+}
+.C{
+   
+    font-size:large;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+.V{
+    color: darkcyan;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px;
+
+}
+.V h2{
+    color:lightblue;
+}
+.qw{
+
+  
+    border-style: ridge;
+    margin-right:50%;
+    border-radius:15px;
+  
+}
+
